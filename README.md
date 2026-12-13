@@ -8,6 +8,6 @@ and year.
 - `Interactive_Goodreads.ipynb` is the dashboard version with widgets.
 - `font/` holds the font used for the word clouds.
 
-The data is not included; the notebooks expect the Kaggle "Goodreads Books" CSV.
+The data is not included; the notebooks read the Goodreads books CSV from Kaggle (`goodreads_books.csv`).
 
 This repository is archived and no longer maintained.
